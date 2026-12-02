@@ -11,10 +11,10 @@ Ajuste = Personas_Cantidad / 4
 
 Arroz_Requerido = Arroz_Cantidad * Ajuste
 Carne_Requerido = Carne_Cantidad * Ajuste
-Salsa_Requerida = Salsa_Cantida * Ajuste
+Salsa_Requerida = Salsa_Cantidad * Ajuste
 
 # Salidas
 print("\n=== Ingredientes necesarios ===")
-print(f"Arroz: {arroz_necesario:.2f} gramos")
-print(f"Carne: {carne_necesaria:.2f} gramos")
-print(f"Salsa: {salsa_necesaria:.2f} mililitros")
+print(f"Arroz: {Arroz_Requerido:.2f} gramos")
+print(f"Carne: {Carne_Requerido:.2f} gramos")
+print(f"Salsa: {Salsa_Requerida:.2f} mililitros")
